@@ -32,7 +32,7 @@ ShopAssist/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ShopAssist-AI-Tool-Calling.git
+git clone https://github.com/mohsinyaseen11/ShopAssist-AI-Tool-Calling.git
 ```
 
 2. Navigate to the project folder:
